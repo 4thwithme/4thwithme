@@ -16,16 +16,21 @@
 
 ## 📚 About Me 📚
 
-<p align="center"><strong>Engineering Manager · Team lead · Full-Stack Engineer · ML Engineer</strong></p>
+<p align="center"><strong>Engineering Manager · Software Architect</strong></p>
 
-I have 8+ years of development experience and a Master's degree in Nuclear Physics and NPPs Engineering. My core traits are problem solving, curiosity, perseverance, and empathy. I am passionate about machine learning, computer vision, and science.
+Engineering manager and software architect, in software since 2018. I lead a team of 8 engineers at an online store with 18,000+ orders a day.
 
-As an Engineering Manager and software engineer, I focus on product quality, clean code, well-organized teamwork, and a healthy team culture — with results delivered on time. I have high UX/UI standards, thrive under pressure, and the more difficult the task, the more enthusiastically I tackle it. I have deep expertise in front-end development, back-end, databases, and UX/UI. I have a high level of AI tools adoption — including advanced usage of Claude Code and AI-assisted workflows. I actively build automated processes and pipelines for web development, leveraging AI tools to maximize engineering efficiency and team productivity.
+- Grew recommendation revenue by 84% and engagement by 172% in 2 years, measured with A/B tests.
+- Designed and built a recommendations platform: 40M+ queries a month at 99.99% availability.
+- Hired 40+ engineers and ran 200+ technical interviews.
+- Made AI coding agents (Claude Code) a daily tool for all engineers.
+
+I still write code: TypeScript, Node.js, Python. I have a Master's degree in Nuclear Power Engineering.
 
 ## 📆 Current State 📆
 
-- 🔭 Currently working on an e-commerce project as Engineering Manager
-- 🌱 Currently learning Machine Learning and Computer Vision
+- 🔭 Engineering Manager at an e-commerce company
+- 🚀 Founder of [Highr](https://highr.tech): turns GitHub activity into reports for developers
 
 ## 📊 My GitHub Stats 📊
 
