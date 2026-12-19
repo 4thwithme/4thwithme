@@ -1,6 +1,6 @@
 name: Highr widgets
 on:
-  schedule: [{ cron: '17 5 * * *' }]
+  schedule: [{ cron: '17 5 * * 1' }] # Mondays
   workflow_dispatch:
 permissions:
   contents: write
