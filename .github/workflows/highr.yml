@@ -1,0 +1,16 @@
+name: Highr widgets
+on:
+  schedule: [{ cron: '17 5 * * *' }]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  widgets:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: 4thwithme/showoffer-mcp@feat/readme-widgets
+        with:
+          # Without the secret, the built-in token reads public work only.
+          token: ${{ secrets.HIGHR_TOKEN || github.token }}
+          timezone: Europe/Madrid
+          theme: auto
