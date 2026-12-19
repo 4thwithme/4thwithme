@@ -18,14 +18,25 @@
 
 <p align="center"><strong>Engineering Manager · Software Architect</strong></p>
 
-Engineering manager and software architect, in software since 2018. I lead a team of 8 engineers at an online store with 18,000+ orders a day.
+I am a hands-on engineering manager and software architect. I work with a team of engineers at an online store, and I still write code with them.
 
-- Grew recommendation revenue by 84% and engagement by 172% in 2 years, measured with A/B tests.
-- Designed and built a recommendations platform: 40M+ queries a month at 99.99% availability.
-- Hired 40+ engineers and ran 200+ technical interviews.
-- Made AI coding agents (Claude Code) a daily tool for all engineers.
+**What I care about**
+- Performance: fast, reliable systems and simple solutions.
+- High-performance teams: clear goals, ownership and honest feedback.
+- Emotional safety: my teammates can ask questions, disagree and make mistakes without fear.
 
-I still write code: TypeScript, Node.js, Python. I have a Master's degree in Nuclear Power Engineering.
+**What I work on**
+- Product recommendations: the strategy, the platform and the machine learning models behind it.
+- An AI shopping assistant that finds products from a customer's own words.
+- AI coding agents (Claude Code) in daily engineering work: workshops and a shared agent framework.
+- Technical design reviews, monitoring and incident response.
+- Hiring, interviews and the growth of engineers on the team.
+
+**Outside work**
+- I build [Highr](https://highr.tech), a product that turns GitHub activity into reports for developers.
+- I taught programming to adults and robotics to children. I still like to teach.
+
+I write mostly TypeScript, Node.js and Python. Before software, I worked in neutron physics. I have a Master's degree in Nuclear Power Engineering.
 
 ## 📆 Current State 📆
 
