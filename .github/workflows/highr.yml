@@ -8,7 +8,7 @@ jobs:
   widgets:
     runs-on: ubuntu-latest
     steps:
-      - uses: 4thwithme/showoffer-mcp@v0.1.8
+      - uses: 4thwithme/showoffer-mcp@bc90d13570542d4492c6bae54d9e7a87711a4177
         with:
           # Without the secret, the built-in token reads public work only.
           token: ${{ secrets.HIGHR_TOKEN || github.token }}
