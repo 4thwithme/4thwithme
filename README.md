@@ -62,7 +62,8 @@ I write mostly TypeScript, Node.js and Python. Before software, I worked in neut
 <a href="https://highr.tech/?utm_source=github&utm_medium=readme&utm_campaign=widgets"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/4thwithme/4thwithme/highr-widgets/productive-days-dark.png"><img src="https://raw.githubusercontent.com/4thwithme/4thwithme/highr-widgets/productive-days.png" width="98%" alt="Most productive days"></picture></a>
 <a href="https://highr.tech/?utm_source=github&utm_medium=readme&utm_campaign=widgets"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/4thwithme/4thwithme/highr-widgets/punch-card-dark.png"><img src="https://raw.githubusercontent.com/4thwithme/4thwithme/highr-widgets/punch-card.png" width="98%" alt="Activity punch card"></picture></a>
 
-<p align="center"><sub>Made with <a href="https://highr.tech/?utm_source=github&utm_medium=readme&utm_campaign=widgets">Highr</a> · <a href="https://github.com/4thwithme/showoffer-mcp#github-readme-widgets">Add these widgets to your README</a></sub></p>
+<p align="center">Want these widgets on your profile? <a href="https://github.com/4thwithme/showoffer-mcp#github-readme-widgets"><strong>Get the Highr GitHub Action</strong></a>.<br>
+It is free and draws your GitHub activity every week. Add one workflow file: no account, no server. Made with <a href="https://highr.tech/?utm_source=github&utm_medium=readme&utm_campaign=widgets">Highr</a>.</p>
 
 ## 💻 My Tech Stack 💻
 
